@@ -1,0 +1,32 @@
+/* global.css */
+
+/* Reset & 기본 세팅 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body,
+#root {
+  height: 100%;
+  font-family: "Noto Sans KR", sans-serif;
+  background-color: #fafafa; /* 전체 배경색 */
+  color: #333;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 16px; /* 화면 가장자리 여백 확보 */
+}
+
+#root {
+  width: 100%;
+  max-width: 480px; /* 모바일 기준 최대 폭 */
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
